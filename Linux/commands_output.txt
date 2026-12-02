@@ -1,0 +1,57 @@
+HOME DIRECTORY
+total 64
+drwxr-x--- 11 adminhiya adminhiya 4096 Dec  2 16:09 .
+drwxr-xr-x  3 root      root      4096 Oct  9 03:50 ..
+-rw-------  1 adminhiya adminhiya 4034 Dec  2 15:53 .bash_history
+-rw-r--r--  1 adminhiya adminhiya  220 Oct  9 03:50 .bash_logout
+-rw-r--r--  1 adminhiya adminhiya 3771 Oct  9 03:50 .bashrc
+drwxr-x---  4 adminhiya adminhiya 4096 Oct  9 03:54 .cache
+drwxr-x---  4 adminhiya adminhiya 4096 Nov 20 07:06 .config
+-rw-r--r--  1 adminhiya adminhiya   51 Dec  2 15:58 .gitconfig
+drwx------  3 adminhiya adminhiya 4096 Nov 20 08:20 .local
+-rw-rw-r--  1 adminhiya adminhiya    0 Dec  2 15:51 .motd_shown
+-rw-r--r--  1 adminhiya adminhiya  807 Oct  9 03:50 .profile
+drwxr-xr-x  8 adminhiya adminhiya 4096 Dec  2 20:54 DeveloperPortfolio
+drwxr-xr-x  7 adminhiya adminhiya 4096 Nov 20 08:35 Downloads
+drwxr-xr-x  2 adminhiya adminhiya 4096 Nov 20 08:34 cse103_backups
+drwxr-xr-x  3 adminhiya adminhiya 4096 Nov 12 10:03 cse103_lab
+-rwx------  1 adminhiya adminhiya    0 Oct  9 06:55 hiya.txt
+drwxr----x  2 adminhiya adminhiya 4096 Oct  9 06:55 myself
+drwxr-xr-x  2 adminhiya adminhiya 4096 Oct  9 07:01 testdir
+-rwxr--r--  1 adminhiya adminhiya    0 Oct  9 07:02 testdir.txt
+RUNNING PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24216 15440 ?        Ss   16:05   0:01 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  16:05   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   16:05   0:00 init-watcher
+root           7  0.1  0.0   4848  2828 hvc0     Sl+  16:05   0:28 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.2  50648 18468 ?        S<s  16:05   0:00 /usr/lib/systemd/systemd-journald
+systemd+      70  0.0  0.1  22428 14512 ?        Ss   16:05   0:00 /usr/lib/systemd/systemd-resolved
+root          92  0.0  0.1  34884 12148 ?        Ss   16:05   0:02 /usr/lib/systemd/systemd-udevd
+root         115  0.0  0.0   2888  2012 ?        Ss   16:05   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         116  0.0  0.0   4472  3128 ?        Ss   16:05   0:00 /usr/sbin/cron -f -P
+DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         238G   67G  171G  29% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   44K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.9G   1% /init
+none            3.9G  540K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             238G   67G  171G  29% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           784M   12K  784M   1% /run/user/1000
+MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       578Mi       7.0Gi       4.1Mi       182Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
