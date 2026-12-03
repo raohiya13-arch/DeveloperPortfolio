@@ -1,0 +1,24 @@
+====================================
+       SYSTEM INFORMATION REPORT
+====================================
+Name: Hiya Rao
+Roll Number: 2601730228
+Date: Wed Dec  2 21:10:28 UTC 2026
+
+CPU Information:
+CPU Model:                               Intel(R) Core(TM) i7-10810U CPU @ 1.10GHz
+Number of Cores: 6
+
+Memory Information:
+Total Memory: 7.6Gi
+Used Memory: 581Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      7 init             0.1
+   2188 bash             0.0
+     92 systemd-udevd    0.0
+
+====================================
+Report generated successfully.
+====================================
